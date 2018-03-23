@@ -1,1 +1,3 @@
-Welcome to the accountplatform wiki!
+目录
+
+[[第一节-环境搭建]]环境搭建
